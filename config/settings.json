@@ -1,0 +1,23 @@
+{
+  "data_root": "C:/HUAWEI_HEALTH_20260723213037",
+  "output_dir": "output",
+  "slow_brain_mode": "auto",
+  "siliconflow_base_url": "https://api.siliconflow.cn/v1",
+  "siliconflow_model": "deepseek-ai/DeepSeek-V3.2",
+  "feature": {
+    "feature_step": "1D",
+    "raw_step": "1m",
+    "baseline_windows_days": [7, 14, 30],
+    "trend_window_days": 7,
+    "min_days_for_trend": 5,
+    "min_hr_samples_per_day": 60,
+    "min_spo2_samples_per_day": 5,
+    "min_valid_sleep_hours": 4.0,
+    "z_score_threshold": 2.5,
+    "spo2_low_threshold": 92.0,
+    "rdi_high_threshold": 15.0,
+    "sleep_score_low_threshold": 50.0,
+    "high_alert_cluster_threshold": 3,
+    "min_event_severity": "medium"
+  }
+}

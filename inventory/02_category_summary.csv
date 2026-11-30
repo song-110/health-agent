@@ -1,0 +1,10 @@
+﻿category_key,category_name,files,size_bytes,nonempty_files,record_count,description
+health_detail,健康明细数据,70,282494843,69,589776,心率、睡眠、血氧、压力、活动小时、告警等健康明细 JSON
+motion_path,运动轨迹数据,4,104498,2,6,运动轨迹、GPS、配速、心率点、运动汇总
+sample_sequence,采样序列数据,5,357249,4,335,睡眠详情等高频/事件序列数据
+sport_per_minute,分钟级运动数据,2,31523658,2,74047,按天合并的分钟级运动记录，包含步数、距离、热量等
+sportshealth_xls,SportsHealth 业务表,94,2921984,94,0,账号、设备、订单、会员、运动、健康报告等 XLS 业务表
+user_int_plan,智能减脂计划,2,11887,1,0,智能减脂计划说明与 JSON
+user_int_run_plan,智能跑步计划,2,10932,1,0,智能跑步计划说明与 JSON
+user_route,用户轨迹数据,2,11950,1,0,用户轨迹数据说明与 JSON
+user_run_plan,跑步计划,2,10753,1,0,跑步计划说明与 JSON

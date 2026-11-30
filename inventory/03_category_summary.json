@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-08-03T21:52:04.767922+08:00",
+  "source_root": "C:\\HUAWEI_HEALTH_20260723213037",
+  "total_files": 183,
+  "total_size_bytes": 317447754,
+  "categories": [
+    {
+      "category_key": "health_detail",
+      "category_name": "健康明细数据",
+      "files": 70,
+      "size_bytes": 282494843,
+      "nonempty_files": 69,
+      "record_count": 589776,
+      "description": "心率、睡眠、血氧、压力、活动小时、告警等健康明细 JSON"
+    },
+    {
+      "category_key": "motion_path",
+      "category_name": "运动轨迹数据",
+      "files": 4,
+      "size_bytes": 104498,
+      "nonempty_files": 2,
+      "record_count": 6,
+      "description": "运动轨迹、GPS、配速、心率点、运动汇总"
+    },
+    {
+      "category_key": "sample_sequence",
+      "category_name": "采样序列数据",
+      "files": 5,
+      "size_bytes": 357249,
+      "nonempty_files": 4,
+      "record_count": 335,
+      "description": "睡眠详情等高频/事件序列数据"
+    },
+    {
+      "category_key": "sport_per_minute",
+      "category_name": "分钟级运动数据",
+      "files": 2,
+      "size_bytes": 31523658,
+      "nonempty_files": 2,
+      "record_count": 74047,
+      "description": "按天合并的分钟级运动记录，包含步数、距离、热量等"
+    },
+    {
+      "category_key": "sportshealth_xls",
+      "category_name": "SportsHealth 业务表",
+      "files": 94,
+      "size_bytes": 2921984,
+      "nonempty_files": 94,
+      "record_count": 0,
+      "description": "账号、设备、订单、会员、运动、健康报告等 XLS 业务表"
+    },
+    {
+      "category_key": "user_int_plan",
+      "category_name": "智能减脂计划",
+      "files": 2,
+      "size_bytes": 11887,
+      "nonempty_files": 1,
+      "record_count": 0,
+      "description": "智能减脂计划说明与 JSON"
+    },
+    {
+      "category_key": "user_int_run_plan",
+      "category_name": "智能跑步计划",
+      "files": 2,
+      "size_bytes": 10932,
+      "nonempty_files": 1,
+      "record_count": 0,
+      "description": "智能跑步计划说明与 JSON"
+    },
+    {
+      "category_key": "user_route",
+      "category_name": "用户轨迹数据",
+      "files": 2,
+      "size_bytes": 11950,
+      "nonempty_files": 1,
+      "record_count": 0,
+      "description": "用户轨迹数据说明与 JSON"
+    },
+    {
+      "category_key": "user_run_plan",
+      "category_name": "跑步计划",
+      "files": 2,
+      "size_bytes": 10753,
+      "nonempty_files": 1,
+      "record_count": 0,
+      "description": "跑步计划说明与 JSON"
+    }
+  ],
+  "health_detail_type_counts": [
+    {
+      "type": 7,
+      "name": "心率",
+      "count": 197406
+    },
+    {
+      "type": 500023,
+      "name": "动态心率",
+      "count": 195332
+    },
+    {
+      "type": 9,
+      "name": "精细化睡眠",
+      "count": 95381
+    },
+    {
+      "type": 12,
+      "name": "锻炼强度",
+      "count": 26426
+    },
+    {
+      "type": 16,
+      "name": "血氧",
+      "count": 21315
+    },
+    {
+      "type": 400021,
+      "name": "血氧",
+      "count": 21315
+    },
+    {
+      "type": 11,
+      "name": "压力/心情/放松",
+      "count": 9590
+    },
+    {
+      "type": 500026,
+      "name": "压力",
+      "count": 9590
+    },
+    {
+      "type": 200005,
+      "name": "活动小时",
+      "count": 8482
+    },
+    {
+      "type": 500024,
+      "name": "静息心率",
+      "count": 2074
+    },
+    {
+      "type": 300002,
+      "name": "运动目标达成",
+      "count": 1082
+    },
+    {
+      "type": 500005,
+      "name": "睡眠检测",
+      "count": 578
+    },
+    {
+      "type": 500010,
+      "name": "睡眠上离床",
+      "count": 349
+    },
+    {
+      "type": 19,
+      "name": "低血氧提醒",
+      "count": 282
+    },
+    {
+      "type": 400022,
+      "name": "血氧偏低",
+      "count": 282
+    },
+    {
+      "type": 13,
+      "name": "静息心率过高告警",
+      "count": 134
+    },
+    {
+      "type": 500021,
+      "name": "心率过高",
+      "count": 134
+    },
+    {
+      "type": 400018,
+      "name": "生理周期",
+      "count": 20
+    },
+    {
+      "type": 14,
+      "name": "静息心率过缓告警",
+      "count": 2
+    },
+    {
+      "type": 500022,
+      "name": "心率过低",
+      "count": 2
+    }
+  ],
+  "sample_sequence_type_counts": [
+    {
+      "type": 700013,
+      "count": 335
+    }
+  ],
+  "sport_type_counts": [
+    {
+      "type": 5,
+      "count": 73721
+    },
+    {
+      "type": 4,
+      "count": 326
+    }
+  ],
+  "xls_groups": [
+    {
+      "group": "用户/账号",
+      "count": 71
+    },
+    {
+      "group": "设备/服务",
+      "count": 5
+    },
+    {
+      "group": "订单/权益",
+      "count": 3
+    },
+    {
+      "group": "其他",
+      "count": 2
+    },
+    {
+      "group": "健康报告",
+      "count": 2
+    },
+    {
+      "group": "会员",
+      "count": 2
+    },
+    {
+      "group": "健康统计",
+      "count": 2
+    },
+    {
+      "group": "家庭关爱",
+      "count": 1
+    },
+    {
+      "group": "健身",
+      "count": 1
+    },
+    {
+      "group": "功能权益",
+      "count": 1
+    },
+    {
+      "group": "发票",
+      "count": 1
+    },
+    {
+      "group": "减脂",
+      "count": 1
+    },
+    {
+      "group": "运动统计",
+      "count": 1
+    },
+    {
+      "group": "字段说明",
+      "count": 1
+    }
+  ]
+}

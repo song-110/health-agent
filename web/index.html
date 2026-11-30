@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>健康智能体动态监测平台</title>
+  <link rel="stylesheet" href="/app/style.css">
+</head>
+<body>
+  <header>
+    <h1>健康智能体动态监测平台</h1>
+    <p>快脑本地计算 · 慢脑语义解释 · 动态 CSV 回访 · 实时日志</p>
+  </header>
+  <nav>
+    <button class="active" data-tab="overview">总览</button>
+    <button data-tab="daily">日特征</button>
+    <button data-tab="alerts">动态告警</button>
+    <button data-tab="reports">异常报告</button>
+    <button data-tab="push">推送</button>
+    <button data-tab="logs">日志</button>
+  </nav>
+  <main>
+    <div id="toast-area"></div>
+    <section id="overview" class="tab active">
+      <div id="status-cards" class="cards"></div>
+      <h2>最近动态报告</h2>
+      <div id="overview-reports"></div>
+    </section>
+    <section id="daily" class="tab">
+      <h2>每日健康特征</h2>
+      <table>
+        <thead><tr><th>日期</th><th>静息心率</th><th>心率P90</th><th>血氧P50</th><th>睡眠评分</th><th>步数</th><th>综合风险</th></tr></thead>
+        <tbody id="daily-body"></tbody>
+      </table>
+    </section>
+    <section id="alerts" class="tab">
+      <h2>动态告警</h2>
+      <table>
+        <thead><tr><th>日期</th><th>指标</th><th>值</th><th>阈值</th><th>窗口</th><th>级别</th><th>说明</th></tr></thead>
+        <tbody id="alerts-body"></tbody>
+      </table>
+    </section>
+    <section id="reports" class="tab">
+      <h2>多重异常报告</h2>
+      <div id="reports-body"></div>
+    </section>
+    <section id="push" class="tab">
+      <h2>推送记录</h2>
+      <table>
+        <thead><tr><th>时间</th><th>标题</th><th>级别</th><th>内容</th></tr></thead>
+        <tbody id="push-body"></tbody>
+      </table>
+    </section>
+    <section id="logs" class="tab">
+      <h2>后台日志</h2>
+      <pre id="logs-body"></pre>
+    </section>
+  </main>
+  <script src="/app/app.js"></script>
+</body>
+</html>

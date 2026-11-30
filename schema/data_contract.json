@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "time_format": "ISO8601",
+  "timezone_policy": "explicit_timezone_or_utc",
+  "unit_policy": "si_units_or_standard_health_units",
+  "missing_policy": "no_imputation_for_vital_signals",
+  "series": {
+    "heart_rate": {
+      "unit": "bpm",
+      "raw_step": "1m",
+      "feature_step": "1D",
+      "aggregates": ["p50", "p90", "max", "mean"],
+      "missing_policy": "no_impute"
+    },
+    "resting_heart_rate": {
+      "unit": "bpm",
+      "raw_step": "sample",
+      "feature_step": "1D",
+      "aggregates": ["median"],
+      "missing_policy": "no_impute"
+    },
+    "blood_oxygen": {
+      "unit": "%",
+      "raw_step": "sample",
+      "feature_step": "1D",
+      "aggregates": ["min", "p10", "p50"],
+      "alert_threshold": 92,
+      "missing_policy": "no_impute"
+    },
+    "sleep": {
+      "unit": "score_hours_percent",
+      "raw_step": "night",
+      "feature_step": "1D",
+      "aggregates": ["score", "duration_h", "efficiency", "rdi", "snore_freq", "deep_part", "wake_count"],
+      "missing_policy": "no_impute"
+    },
+    "sport_minute": {
+      "unit": "steps_m_kcal_min",
+      "raw_step": "1m",
+      "feature_step": "1D",
+      "aggregates": ["steps", "distance_m", "calorie", "minutes"],
+      "missing_policy": "zero_when_no_record"
+    }
+  },
+  "gradient": {
+    "method": "linear_regression_slope",
+    "window_days": 7,
+    "min_valid_days": 5,
+    "unit_suffix": "/day"
+  }
+}
